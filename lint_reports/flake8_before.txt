@@ -1,0 +1,44 @@
+api.py:15:1: E302 expected 2 blank lines, found 1
+api.py:36:1: E302 expected 2 blank lines, found 1
+api.py:40:1: E302 expected 2 blank lines, found 1
+api.py:44:80: E501 line too long (82 > 79 characters)
+api.py:45:80: E501 line too long (82 > 79 characters)
+api.py:46:80: E501 line too long (109 > 79 characters)
+api.py:47:80: E501 line too long (106 > 79 characters)
+api.py:48:80: E501 line too long (109 > 79 characters)
+api.py:49:80: E501 line too long (103 > 79 characters)
+api.py:51:80: E501 line too long (80 > 79 characters)
+api.py:52:80: E501 line too long (88 > 79 characters)
+api.py:53:27: E127 continuation line over-indented for visual indent
+api.py:54:80: E501 line too long (97 > 79 characters)
+api.py:55:80: E501 line too long (89 > 79 characters)
+api.py:56:80: E501 line too long (87 > 79 characters)
+api.py:57:80: E501 line too long (91 > 79 characters)
+api.py:62:80: E501 line too long (87 > 79 characters)
+api.py:66:60: W292 no newline at end of file
+src/data_ingestion.py:7:1: E302 expected 2 blank lines, found 1
+src/data_ingestion.py:19:20: W292 no newline at end of file
+src/feature_engineering.py:8:1: E302 expected 2 blank lines, found 1
+src/feature_engineering.py:13:80: E501 line too long (82 > 79 characters)
+src/feature_engineering.py:14:38: E127 continuation line over-indented for visual indent
+src/feature_engineering.py:24:80: E501 line too long (90 > 79 characters)
+src/feature_engineering.py:33:20: W292 no newline at end of file
+src/inference.py:4:1: F401 'numpy as np' imported but unused
+src/inference.py:8:1: E302 expected 2 blank lines, found 1
+src/inference.py:21:28: W292 no newline at end of file
+src/model_training.py:9:1: E302 expected 2 blank lines, found 1
+src/model_training.py:28:46: W292 no newline at end of file
+tests/test_data_ingestion.py:5:1: E302 expected 2 blank lines, found 1
+tests/test_data_ingestion.py:11:1: E302 expected 2 blank lines, found 1
+tests/test_data_ingestion.py:14:22: W292 no newline at end of file
+tests/test_feature_engineering.py:5:1: E302 expected 2 blank lines, found 1
+tests/test_feature_engineering.py:11:1: E302 expected 2 blank lines, found 1
+tests/test_feature_engineering.py:15:61: W292 no newline at end of file
+tests/test_inference.py:4:1: E302 expected 2 blank lines, found 1
+tests/test_inference.py:10:1: E302 expected 2 blank lines, found 1
+tests/test_inference.py:13:27: W292 no newline at end of file
+tests/test_integration.py:7:1: E302 expected 2 blank lines, found 1
+tests/test_integration.py:17:21: W292 no newline at end of file
+tests/test_model_training.py:1:80: E501 line too long (88 > 79 characters)
+tests/test_model_training.py:6:1: E302 expected 2 blank lines, found 1
+tests/test_model_training.py:12:67: W292 no newline at end of file
